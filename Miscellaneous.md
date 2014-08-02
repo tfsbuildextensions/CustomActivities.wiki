@@ -7,7 +7,7 @@
 <p>Some activities are tightly bound to 3rd party products. Due to these requirements these activities are not included directly in this project but hosted on other sites.</p>
 <ul>
 <li><a href="https://tfsbuildextensions.codeplex.com/wikipage?title=TFS%20Build%202010%20Activity%20to%20run%20Typemock%20Isolator%20based%20tests">TFS Build 2010 Activity to run Typemock Isolator based tests</a> (also has details for TFS 2012)</li>
-<li><a href="http://visualstudiogallery.msdn.microsoft.com/en-us/2d7c8577-54b8-47ce-82a5-8649f579dcb6">Microsoft Team Foundation Server Build Extensions Power Tool</a>
+<li><a href="http://visualstudiogallery.msdn.microsoft.com/2011f516-15a7-4f9a-8b86-1e0894a75739">Microsoft Team Foundation Server Build Extensions Power Tool</a>
 <ul>
 <li>Ant Task and Workflow Activity</li>
 <li>Maven 2 Task and Workflow Activity</li>
