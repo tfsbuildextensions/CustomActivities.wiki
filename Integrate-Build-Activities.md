@@ -67,7 +67,7 @@ In this example we are Using the DefaultTemplate, find the ‘Compile the Projec
 
 The follow figure show a possible  workflow for using the  StyleCop activity
 
-[Screenshot](Intergrate1.png)
+![Screenshot](Intergrate1.png)
 
 ### Running the Build
 
@@ -75,4 +75,4 @@ If you have not done so already create a build using this process template. It i
 
 So create a new build using the edited template. Run the build and if it is all OK you should see a build log similar to the graphic below including your new activities output
 
-[Screenshot](Intergrate2.png)
+![Screenshot](Intergrate2.png)
