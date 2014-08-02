@@ -14,17 +14,17 @@ The activity can be added anywhere in the build workflow. The properties you nee
 
 The minimum properties you need to set for each possible action are as follows
 
-|Action| Required  |Optional |Output |
-|:-----------:|:------------------:|:--------------:|
-|AddDays| Format, Value | Start |Result |
-|AddHours | Format, Value|  Start |Result |
-|AddMilliseconds|Format| Value | Start |Result| 
-|AddMinutes |Format, Value | Start |Result |
-|AddMonths |Format, Value | Start| Result |
-|AddSeconds |Format, Value | Start| Result |
-|AddTicks |Format, Value | Start |Result |
-|AddYears |Format, Value  |Start| Result |
-|CheckBetween |Start, End  |UseUtc \ BoolResult |
-|CheckLater |Start | UseUtc | BoolResult |
-|Get |Format |UseUtc| Result |
-|GetElapsed |Format, Start | End, UseUtc | Result |
+| Action          | Required       | Optional | Output    |
+| --------------- | -------------- | -------- | --------- |
+| AddDays         | Format, Value  | Start | Result |
+| AddHours        | Format, Value  |  Start | Result |
+| AddMilliseconds | Format, Value | Start | Result | 
+| AddMinutes      | Format, Value  | Start |Result |
+| AddMonths       | Format, Value | Start| Result |
+| AddSeconds      | Format, Value | Start| Result |
+| AddTicks        | Format, Value | Start |Result |
+| AddYears        | Format, Value  | Start| Result |
+| CheckBetween    | Start, End  | UseUtc | BoolResult |
+| CheckLater      | Start | UseUtc | BoolResult |
+| Get             | Format | UseUtc | Result |
+| GetElapsed      | Format, Start | End, UseUtc | Result |
