@@ -2,11 +2,11 @@
 
 The CAT.NET activity can be used to run the CATNetCmd.exe tool to check for security issues in an assembly. For more details on this tool see the  MSDN Security Tools blog. In this example we aim to show the basic steps that are required to get the activity integrated into a build.
 
-Whether this activity is still that useful as much of its functionality has moved into the Code Analysis built into Visual Studio
+Whether this activity is still that useful is an interesting question as much of its functionality has moved into the Code Analysis built into Visual Studio
 
 Before you can make use of any of the  TFS 2010 community build activities you have to make sure they are available for the build system and on your development PC. Instructions for this process can be found in the ALM Rangers build guide or in the getting started page of this wiki. This page assumes the CatNetScan activity is available in the developers build process workflow toolbox.
 
-Installing Cat.NET
+## Installing Cat.NET
 
 The 2.0 CTP of Cat.NET can be downloaded from Microsoft Connect
 * [32 bit](http://download.microsoft.com/download/3/3/4/334E8A84-0F1B-4E3C-AF5F-99DA8AE0601F/CATNETx32.msi)
