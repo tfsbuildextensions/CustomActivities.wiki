@@ -12,7 +12,7 @@ The following activities are included this project. Once you are able to  integr
 * CatNetScan -  [Getting started with the CatNetScan activity](Getting started with the CatNetScan activity)
 * ClickOnce 
 * CodeMetric -  [Getting started with the CodeMetric and CodeMetricHistory activity](Getting started with the CodeMetric and CodeMetricHistory activity)
-* CompareLabels -  [Getting started with the CompareLabels activity](Getting started with the CompareLabels activity) 
+* CompareLabels 
 * DateAndTime -  [Getting started with the DateTime activity](Getting started with the DateTime activity) 
 * Email -  [Getting started with the email activity](Getting started with the email activity) 
 * ExecuteWorkflow 
