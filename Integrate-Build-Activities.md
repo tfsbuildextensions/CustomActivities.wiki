@@ -67,14 +67,12 @@ In this example we are Using the DefaultTemplate, find the ‘Compile the Projec
 
 The follow figure show a possible  workflow for using the  StyleCop activity
 
-image_thumb2
+[Screenshot](Intergrate1.png)
 
- 
-
-Running the Build
+### Running the Build
 
 If you have not done so already create a build using this process template. It is worth remembering here that you do not need to do any previous steps on a development PC as long as you DO NOT wish to edit the process template on that PC. You can create a new build that uses your template with custom activity on any PC.
 
 So create a new build using the edited template. Run the build and if it is all OK you should see a build log similar to the graphic below including your new activities output
 
-image_thumb4
+[Screenshot](Intergrate2.png)
