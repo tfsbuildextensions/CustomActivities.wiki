@@ -1,5 +1,5 @@
 ## Getting Started
-* [How to integrate the community build activities into your build process template](IntegrateBuildActivities)
+* [How to integrate the community build activities into your build process template](Integrate Build Activities)
 * [Miscellaneous](Miscellaneous)
 
 ## Included PowerShell Scripts
