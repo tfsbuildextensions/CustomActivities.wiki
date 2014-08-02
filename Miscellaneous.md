@@ -1,12 +1,12 @@
 <h2>Books that Cover Customizing TFS 2010 Build</h2>
 <ul>
-<li><a href="/tfsbuildextensions/wikipage?title=http%3a%2f%2fwww.edsquared.com%2f2011%2f03%2f05%2fBook%2bProfessional%2bTeam%2bFoundation%2bServer%2b2010%2bFrom%2bWrox.aspx&amp;referringTitle=Home">Professional Team Foundation Server 2010</a>, Wrox</li>
-<li><a href="/tfsbuildextensions/wikipage?title=http%3a%2f%2fwww.amazon.com%2fgp%2fproduct%2f0735645248%2fref%3das_li_ss_tl%3fie%3dUTF8%26tag%3dblankenship-20%26linkCode%3das2%26camp%3d1789%26creative%3d390957%26creativeASIN%3d0735645248&amp;referringTitle=Home">Inside the Microsoft Build Engine: Using MSBuild and Team Foundation Build</a>, Microsoft Press</li>
+<li><a href="http://www.edsquared.com%2f2011%2f03%2f05%2fBook%2bProfessional%2bTeam%2bFoundation%2bServer%2b2010%2bFrom%2bWrox.aspx">Professional Team Foundation Server 2010</a>, Wrox</li>
+<li><a href="http://fwww.amazon.com%2fgp%2fproduct%2f0735645248%2fref%3das_li_ss_tl%3fie%3dUTF8%26tag%3dblankenship-20%26linkCode%3das2%26camp%3d1789%26creative%3d390957%26creativeASIN%3d0735645248">Inside the Microsoft Build Engine: Using MSBuild and Team Foundation Build</a>, Microsoft Press</li>
 </ul>
 <h2>Externally Hosted Workflow Activities</h2>
 <p>Some activities are tightly bound to 3rd party products. Due to these requirements these activities are not included directly in this project but hosted on other sites.</p>
 <ul>
-<li><a hrefhttps://tfsbuildextensions.codeplex.com/wikipage?title=TFS%20Build%202010%20Activity%20to%20run%20Typemock%20Isolator%20based%20tests">TFS Build 2010 Activity to run Typemock Isolator based tests</a> (also has details for TFS 2012)</li>
+<li><a href="https://tfsbuildextensions.codeplex.com/wikipage?title=TFS%20Build%202010%20Activity%20to%20run%20Typemock%20Isolator%20based%20tests">TFS Build 2010 Activity to run Typemock Isolator based tests</a> (also has details for TFS 2012)</li>
 <li><a href="http://visualstudiogallery.msdn.microsoft.com/en-us/2d7c8577-54b8-47ce-82a5-8649f579dcb6">Microsoft Team Foundation Server Build Extensions Power Tool</a>
 <ul>
 <li>Ant Task and Workflow Activity</li>
