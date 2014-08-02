@@ -16,13 +16,13 @@ The CodeMetric activity can be added to the workflow. As the tool works with com
 
 As well as the CodeMetric activity there is also the associated CodeMetricHistory activity, this is used to manage your archive of CodeActivity metrics logs. This also can optionally be added to the workflow.
 
-![Screenshot](CodeMetric1.png)
+![Screenshot](Codemetric1.png)
 
 ## Setting the Properties
 
 The following properties need to be set for the CodeMetrics activity
 
-![Screenshot](CodeMetric2.png)
+![Screenshot](Codemetric2.png)
 
 The entries shown above are minimum properties required
 * BinariesDirectory – the directory to scan for the assemblies to  run CodeMetrics on e.g. BinariesDirectory 
@@ -48,7 +48,7 @@ As well as the compulsory properties there a couple more you need to set. These 
 
 If all you want is to do is put the code metric data in the drops location, this is enough. However the CodeMetricHistory activity allows you to keep a fixed number of CodeMetric results in a central location. The properties on the CodeMetricHistory activity to do this are
 
-![Screenshot](CodeMetric3.png)
+![Screenshot](Codemetric3.png)
 
 * HistoryDirectory – The centralised store location e.g. c:\tmp\history 
 * HistoryFileName – A unique name for each log file e.g. string.Format(“{0}.xml,LabelName) where LabelName is the build name 
@@ -61,6 +61,6 @@ Note: I can see not reason why the CodeMetricHistory activity could not be used 
 
 The build output should be similar to that shown below
 
-![Screenshot](CodeMetric4.png)
+![Screenshot](Codemetric4.png)
 
 The Metric.XML file is also available for further processing in the builds drop folder.
