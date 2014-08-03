@@ -61,7 +61,7 @@ The following activities are included this project. Once you are able to  integr
   * BuildStepDuration -  [Getting Started with BuildStepDuration activity](Getting Started with BuildStepDuration activity) 
   * BuildWorkspace 
   * GetBuild 
-  * GetBuildAgentMachineName -  [Get the physical machine name of and agent](Get the physical machine name of and agent) 
+  * GetBuildAgentMachineName -  [Get the physical machine name of and agent](http://nakedalm.com/reserve-an-agent-for-a-special-build-in-team-foundation-server-2012/) 
   * GetBuildController 
   * GetBuildDefinition 
   * GetBuildServer 
