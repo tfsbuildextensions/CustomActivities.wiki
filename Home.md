@@ -8,6 +8,7 @@ See [Run and pass data to scripts and programs](http://msdn.microsoft.com/en-us/
 ## Included Community Activities
 The following activities are included this project. Once you are able to  integrate the extensions into your build process template the usage of each activity should be fairly obvious.
 * AssemblyInfo -  [Getting started with the AssemblyInfo activity](Getting started with the AssemblyInfo activity)
+* AssociateMergedChangesetsAndWorkItems - [Including merges and associated work items in a build](Including merges and associated work items in a build)
 * AWS 
 * CatNetScan -  [Getting started with the CatNetScan activity](Getting started with the CatNetScan activity)
 * ClickOnce 
@@ -27,7 +28,6 @@ The following activities are included this project. Once you are able to  integr
 * HyperV -  [Getting started with the Hyper-V activity](Getting started with the Hyper-V activity) 
 * IIS7 
 * ILMerge 
-* [Including merges and associated work items in a build](Including merges and associated work items in a build)
 * InvokePowerShellCommand – [Getting started with the InvokePowerShellCommand activity](Getting started with the InvokePowerShellCommand activity) 
 * InvokeRemoteScript - [Getting started with InvokeRemoteScript](Getting started with InvokeRemoteScript) 
 * IsBuildRunning 
