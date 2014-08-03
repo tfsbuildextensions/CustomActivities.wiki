@@ -22,7 +22,7 @@ To start the customization, a download of the Build Process Template is required
 
 Create and store a Visual Studio Solution on “Build Process Templates” folder to manipulate a Build Template. This project will reference TFS Build Extensions and other libraries as shown bellow: 
 
-![Screenshot](InvokeRemote1.png)
+![Screenshot](InvokeRemote15.png)
 
 ### Customize Build Process Template 
 
