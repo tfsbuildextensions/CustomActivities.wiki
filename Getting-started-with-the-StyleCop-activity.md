@@ -26,7 +26,7 @@ We can now start to edit the process template mapped in the previous step to add
 
 Previously this documentation detailed a process where the StyleCop settings, the rules to test against, were loaded from the same folder as the solution or project being built and applied to all the .CS files under this folder. This meant that if you wanted different settings files for different projects in a solution you had to build each project separately, a different row in the’ Item to Build’ dialog of the build process
 
-![Screenshot](stylecop1.png]
+![Screenshot](stylecop1.png)
 
 This works fine for some teams, but does mean that you cannot just build the solution files and have different StyleCop settings files used for each project without manually managing what is build and in what order. 
 
@@ -38,7 +38,7 @@ In this version we find the StyleCop settings file in teh same foilder as the .S
 
 In this example we are Using the DefaultTemplate, find the ‘Compile the Project’ sequence and add the activities as show in a graphic below. We have chosen to add the sequence inside the compile phase of the project so we can pickup the solution file’s location, but you could choose a different location if that better meets you needs. The StyleCop activity does not require to be after the compile stage as it works against the .CS files, not the compiled assemblies.
 
-![Screenshot](stylecop2.png]
+![Screenshot](stylecop2.png)
 
 To add this block of activities:
 1. Add a new sequence activity, named it “Run StyleCop” 
@@ -79,7 +79,7 @@ In this version we find each StyleCop settings files then use it to test all the
 
 In this example we are Using the DefaultTemplate, find the ‘Compile the Project’ sequence and add the activities as show in a graphic below the ‘Run MSBuild for Project’. We have chosen to add the sequence inside the compile phase of the project so we can pickup the solution file’s location, but you could choose a different location if that better meets you needs. The StyleCop activity does not require to be after the compile stage as it works against the .CS files, not the compiled assemblies.
 
-![Screenshot](stylecop3.png]
+![Screenshot](stylecop3.png)
 
 To add this block of activities:
 1. Add a new sequence activity, named it “Run StyleCop” 
@@ -114,6 +114,6 @@ If you have not done so already create a build using this process template. It i
 
 So create a new build using the edited template. Run the build and if it is all OK you should see a build log similar to the graphic below. The actual output will depend on the method used above.
 
-![Screenshot](stylecop4.png]
+![Screenshot](stylecop4.png)
 
 Notice that the FXCop (code analysis) results appear within the main build summary (green), but the StyleCop violations (red) appear in the Other Errors and Warnings section. Unfortunate this cannot be altered. You cannot add extra bits to the main build summary. However, you could choose to fail the build if there are StyleCop violations

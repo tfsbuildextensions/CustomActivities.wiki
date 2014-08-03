@@ -56,7 +56,7 @@ The following activities are included this project. Once you are able to  integr
 * TFS Activities 
   * AssociateMergedChangesetsAndWorkItems - [Getting started with AssociateMergedChangesetsAndWorkItems](Including merges and associated work items in a build)
   * AgentSettingsTags -  [Add and remove Tags during the build for Agent Settings](Add and remove Tags during the build for Agent Settings) 
-  * BuildAgentTags -  [Add and remove Tags from a build agent](Add and remove Tags from a build agent)
+  * BuildAgentTags -  [Add and remove Tags from a build agent](http://nakedalm.com/reserve-an-agent-for-a-special-build-in-team-foundation-server-2012/)
   * BuildReport 
   * BuildStepDuration -  [Getting Started with BuildStepDuration activity](Getting Started with BuildStepDuration activity) 
   * BuildWorkspace 
