@@ -11,13 +11,13 @@ The following activities are included this project. Once you are able to  integr
 * AWS 
 * CatNetScan -  [Getting started with the CatNetScan activity](Getting started with the CatNetScan activity)
 * ClickOnce 
+* Code Coverage - [Failing builds based on code coverage percentage](Failing builds based on code coverage percentage) 
 * CodeMetric -  [Getting started with the CodeMetric and CodeMetricHistory activity](Getting started with the CodeMetric and CodeMetricHistory activity)
 * CompareLabels 
 * DateAndTime -  [Getting started with the DateTime activity](Getting started with the DateTime activity) 
 * Email -  [Getting started with the email activity](Getting started with the email activity) 
 * ExecuteWorkflow 
 * ExpandVariables 
-* [Failing builds based on code coverage percentage](Failing builds based on code coverage percentage) 
 * File -  [Getting started with the file activity](Getting started with the file activity) 
 * FileCopyRemote - [Getting started with FileCopyRemote](Getting started with FileCopyRemote)
 * Ftp – [Getting started with Ftp activity](Getting started with Ftp activity) 
