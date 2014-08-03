@@ -26,6 +26,7 @@ Here are the variables available in the template : %BUILD_DEFINITION%
 
 Here's an example of a working sonar properties template format :
 
+<pre>
 # Project identification
 sonar.projectKey=mycompany:%BUILD_DEFINITION_UNDERSCORE%
 sonar.projectVersion=%BUILD_NUMBER_DEFAULT_SUFFIX%
@@ -63,6 +64,7 @@ sonar.gallio.timeoutMinutes=10
 sonar.opencover.installDirectory=D:/Sonar.Net/OpenCover
 
 sonar.gallio.coverage.excludes=Microsoft.Practices.*
+</pre>
 
 ### Integrate the build activity in your build template
 It is useful to add a global parameter (browsable) "Run Sonar Analysis" to enable Sonar to launch or not during a build.
