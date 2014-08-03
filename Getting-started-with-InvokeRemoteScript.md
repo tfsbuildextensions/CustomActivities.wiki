@@ -60,7 +60,9 @@ The full set of properties available are:
  
 
 Download SSH Keys
+
 ![Screenshot](InvokeRemote5.png)
+
 The full set of properties available are: 
 
 | Parameter | Value |
