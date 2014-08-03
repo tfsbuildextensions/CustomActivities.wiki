@@ -51,7 +51,7 @@ The following activities are included this project. Once you are able to  integr
 * Sonar -  [Getting started with the Sonar activity](Getting started with the Sonar activity) 
 * SPDisposeCheck – [Getting started with the SPDisposeCheck activity](Getting started with the SPDisposeCheck activity) 
 * SqlExecute 
-* StatLight -  [Getting started with the StatLight Silverlight test activity](Getting started with the StatLight Silverlight test activity) 
+* StatLight  
 * StyleCop – [Getting started with the StyleCop activity](Getting started with the StyleCop activity)  
 * TFS Activities 
   * AssociateMergedChangesetsAndWorkItems - [Getting started with AssociateMergedChangesetsAndWorkItems](Including merges and associated work items in a build)
