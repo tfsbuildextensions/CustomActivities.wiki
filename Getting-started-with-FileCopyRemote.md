@@ -24,13 +24,13 @@ To start the customization, a download of the Build Process Template is required
 
 Create and store a Visual Studio Solution on “Build Process Templates” folder to manipulate a Build Template. This project will reference TFS Build Extensions and other libraries as show bellow:
 
-![Screenshot)(FileCopyRemote1.png)
+![Screenshot](FileCopyRemote1.png)
 
 Customize Build Process Template
 
 Create four new required parameters on “SSH Build Template”.
 
-![Screenshot)(FileCopyRemote2.png)
+![Screenshot](FileCopyRemote2.png)
 
 The full set of new required parameters are:
 
@@ -48,11 +48,11 @@ After the solution is created, open “SSH Build Template” to add build Activi
 
 1. It´s required to execute a download of Putty register (SSHKeys.reg). To perform this operation, use the Build Activity GetTeamProjectCollection together with Build Activity DownloadFile. Put these Build Activities on “Run on Agent” sequence.
 
-![Screenshot)(FileCopyRemote3.png)
+![Screenshot](FileCopyRemote3.png)
 
 GetTeamProjectCollection
 
-![Screenshot)(FileCopyRemote4.png)
+![Screenshot](FileCopyRemote4.png)
 
 The full set of properties available are:
 
@@ -62,7 +62,7 @@ The full set of properties available are:
 | Result | TeamProjectCollection |
  
 Download SSH Keys Reg File
-![Screenshot)(FileCopyRemote5.png)
+![Screenshot](FileCopyRemote5.png)
   
 The full set of properties available are:
 
@@ -77,15 +77,15 @@ The full set of properties available are:
 
 2. Create a new variable called “SSHAuth” of type “TfsBuildExtensions.Activities.SSH.SSHAuthentication”.
 
-![Screenshot)(FileCopyRemote6.png)
+![Screenshot](FileCopyRemote6.png)
 
 3. After "Set TestStatus to Succeeded” of SetBuildProperties activity, initialize SSHAuth variable, SSHAuthenticationType, “SSH User” and “SSH Key” in “Assign Build Activity”.
 
-![Screenshot)(FileCopyRemote7.png)
+![Screenshot](FileCopyRemote7.png)
 
 a. Initialize SSH Auth
 
-![Screenshot)(FileCopyRemote8.png) 
+![Screenshot](FileCopyRemote8.png) 
 
 The full set of properties available are:
 
@@ -98,7 +98,7 @@ The full set of properties available are:
 
 b. Initialize SSH AuthenticationType
 
-![Screenshot)(FileCopyRemote9.png)
+![Screenshot](FileCopyRemote9.png)
 
 The full set of properties available are:
 
@@ -112,7 +112,7 @@ The full set of properties available are:
 c. Initialize SSH User
 
 
-![Screenshot)(FileCopyRemote10.png)
+![Screenshot](FileCopyRemote10.png)
 
 
 The full set of properties available are:
@@ -126,9 +126,10 @@ The full set of properties available are:
 
 d. Initialize SSH Key
 
-![Screenshot)(FileCopyRemote11.png)
+![Screenshot](FileCopyRemote11.png)
 
 The full set of properties available are:
+
 | Parameter | Value |
 |:--|:--|
 | DisplayName  | Initialize SSH Key |
@@ -139,11 +140,12 @@ The full set of properties available are:
 4. After “Initialize SSH Key”, add the Build Activity “FileCopyRemote”. For this example, Build Template will copy a source code stored on TFS to Linux.
 
 
-![Screenshot)(FileCopyRemote12.png)
+![Screenshot](FileCopyRemote12.png)
 
 The full set of properties available are:
+
 | Parameter | Value |
-|:--|:--|
+|:----|:----|
 | Authentication | sshAuth |
 | KnowHostFile | """" + System.IO.Path.Combine(buildDirectory, "SSHKeys.reg") + """" |
 | Protocol | SSHCopyProtocol.sftp |
@@ -157,6 +159,6 @@ The full set of properties available are:
 
 When a build run the pscp command, it displays on Build Message Log.
 
-![Screenshot)(FileCopyRemote13.png)
+![Screenshot](FileCopyRemote13.png)
 
 
