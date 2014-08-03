@@ -92,7 +92,7 @@ The following activities are included this project. Once you are able to  integr
 * WorkItemTracking 
 * XML 
 * XMLFile 
-* Zip -  [Getting started with the Zip activity]() 
+* Zip -  [Getting started with the Zip activity](Getting started with the Zip activity) 
 
 ## MSDN Documentation
 * [Standard Build Workflow Activities Documentation](http://msdn.microsoft.com/library/gg265783.aspx)
