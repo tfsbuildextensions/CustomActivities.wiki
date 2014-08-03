@@ -8,7 +8,6 @@ See [Run and pass data to scripts and programs](http://msdn.microsoft.com/en-us/
 ## Included Community Activities
 The following activities are included this project. Once you are able to  integrate the extensions into your build process template the usage of each activity should be fairly obvious.
 * AssemblyInfo -  [Getting started with the AssemblyInfo activity](Getting started with the AssemblyInfo activity)
-* AssociateMergedChangesetsAndWorkItems - [Including merges and associated work items in a build](Including merges and associated work items in a build)
 * AWS 
 * CatNetScan -  [Getting started with the CatNetScan activity](Getting started with the CatNetScan activity)
 * ClickOnce 
@@ -55,7 +54,7 @@ The following activities are included this project. Once you are able to  integr
 * StatLight -  [Getting started with the StatLight Silverlight test activity](Getting started with the StatLight Silverlight test activity) 
 * StyleCop – [Getting started with the StyleCop activity](Getting started with the StyleCop activity)  
 * TFS Activities 
-  * AssociateMergedChangesetsAndWorkItems -  [Getting started with AssociateMergedChangesetsAndWorkItems] (Getting started with AssociateMergedChangesetsAndWorkItems)
+  * AssociateMergedChangesetsAndWorkItems - [Getting started with AssociateMergedChangesetsAndWorkItems](Including merges and associated work items in a build)
   * AgentSettingsTags -  [Add and remove Tags during the build for Agent Settings](Add and remove Tags during the build for Agent Settings) 
   * BuildAgentTags -  [Add and remove Tags from a build agent](Add and remove Tags from a build agent)
   * BuildReport 
