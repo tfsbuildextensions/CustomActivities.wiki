@@ -1,10 +1,10 @@
 The BuildStepDuration activity enables build managers to view the breakdown of build steps in the build summary screen of a completed build. By default, the activity lists only the ten slowest running build steps but user ahs the option to view either the ten quickest or all the build steps. This information is really useful in cases where the build manager is looking to optimise build times and want to determine how long each part of build is taking. The following screenshot illustrates how the output from this activity looks like.
 
-!(Screenshot)[BuildStepDuration1.png)
+![Screenshot](BuildStepDuration1.png)
 
 Using this activity is very simple. Just drag and drop the activity right before the end of your build process. The default view is to show the ten slowest build steps. The following screenshot illustrates using this activity in a build using TFS 2012’s default build template.
 
-!(Screenshot)[BuildStepDuration2.png)
+![Screenshot](BuildStepDuration2.png)
 
 The BuildStepDuration activity contains the following properties
 
@@ -18,4 +18,4 @@ SummarySectionHeading The text shown in the heading of summary section of the co
 
 The following screenshot illustrates an example of how these properties are set for one of my build.
 
-!(Screenshot)[BuildStepDuration3.png)
+![Screenshot](BuildStepDuration3.png)
