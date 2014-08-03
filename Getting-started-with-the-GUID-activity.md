@@ -8,7 +8,7 @@ First we need to create the variables to store the generated GUID. In most cases
 
 ![Screenshot](Guid1.png)
 
-Step2 Add the GUID activity
+## Step 2 Add the GUID activity
 
 The GUID activity can be created anywhere in the build workflow. 
 
