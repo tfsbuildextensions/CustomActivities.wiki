@@ -23,7 +23,7 @@ The following activities are included this project. Once you are able to  integr
 * Ftp – [Getting started with Ftp activity](Getting started with Ftp activity) 
 * FxCop -  [Getting started with the fxcop activity](Getting started with the fxcop activity)
 * Guid -  [Getting started with the GUID activity](Getting started with the GUID activity) 
-* Hello - [A sample to show basic structure of an activity](A sample to show basic structure of an activity), just writes a message to the build log 
+* Hello - A sample to show basic structure of an activity, just writes a message to the build log 
 * HyperV -  [Getting started with the Hyper-V activity](Getting started with the Hyper-V activity) 
 * IIS7 
 * ILMerge 
