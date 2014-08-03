@@ -35,7 +35,7 @@ First create a directory on the FTP site using the Ftp activity with action “F
 
 The last step is to upload all files. The workflow has another FTP activity with action set to “FtpAction.UploadFiles”, passing in the enumeration “DropFiles”. The value of all properties of this activity are shown below.
 
-![Screenshot](Ftp4.png)
+![Screenshot](ftp4.png)
 
 And that is it. At the end of the sequence execution everything in the root of drop folder will be uploaded to the Ftp site provided. 
 
@@ -43,4 +43,4 @@ And that is it. At the end of the sequence execution everything in the root of d
 
 When your run the build workflow, you should see the Ftp activity being executed and the files in the drop location being uploaded to the ftp directory.
 
-![Screenshot](Ftp5.png)
+![Screenshot](ftp5.png)
