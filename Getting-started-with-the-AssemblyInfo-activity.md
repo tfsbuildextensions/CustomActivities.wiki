@@ -29,63 +29,36 @@ Next add the AssemblyInfo activity (from whichever tab it was added to in toolbo
 ![Screenshot](AssemblyInfo4.png)
 
 The following is a list of the properties available. Note that many allow use the tokens to allow the updating of current values
-* Files  InArgument<IEnumerable<string>>  [Required] Sets the AssemblyInfo files to update 
-* AssemblyVersion  InArgument<string> 
-Setting the value to null will disable updating this attribute. The following tokens are supported 
-  * $(current) 
-  * $(increment) 
-  * $(date:<format>) 
-  * e.g.  “$(current) .$(current).$(increment).$(date:yyyy)“
-* AssemblyFileVersion  InArgument<string> Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(current) 
-  * $(increment) 
-  * $(date:<format>) 
-* AssemblyInformationalVersion InArgument<string> Setting the value to null will disable updating this attribute. 
- The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* AssemblyCompany  InArgument<string> Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* AssemblyConfiguration  InArgument<string> Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* AssemblyCopyright  InArgument<string> Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* AssemblyCulture  InArgument<string> Setting the value to null will disable updating this attribute
-* AssemblyDelaySign  InArgument<bool?>  Setting the value to null will disable updating this attribute Set to true to mark the assembly for delay signing. 
-* AssemblyDescription  InArgument<string> Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* Guid InArgument<System.Guid?>  Sets the assembly GUID  Setting the value to null will disable updating this attribute. 
-* AssemblyKeyFile InArgument<string>  Sets the key file to use to sign the assembly. Setting the value to null will disable updating this attribute.  
-* AssemblyKeyName  InArgument<string>  Sets the name of a key container within the CSP containing the key pair used to generate a strong name. Setting the value to null will disable updating this attribute 
-* AssemblyProduct  InArgument<string>  Setting the value to null will disable updating this attribute.  The following tokens are supported 
-  * $(version) 
-  * $(fileversion) 
-  * $(date:<format>) 
-* AssemblyTitle  InArgument<string>  Setting the value to null will disable updating this attribute.  The following tokens are supported 
-   * $(version) 
-   * $(fileversion) 
-   * $(date:<format>) 
-* AssemblyTrademark  InArgument<string>  Setting the value to null will disable updating this attribute.  The following tokens are supported 
-   * $(version) 
-   * $(fileversion) 
-   * $(date:<format>) 
-* CLSCompliant  InArgument<bool?>  Set to true to mark the assembly CLS compliant. Setting the value to null will disable updating this attribute. 
-* ComVisible  InArgument<bool?>  Set to true to mark the assembly ComVisible . Setting the value to null will disable updating this 
-* MaxAssemblyVersion  OutArgument<Version> Gets the max computed version 
-* MaxAssemblyFileVersion  OutArgument<Version> Gets the max computed version 
-* MaxAssemblyInformationalVersion  OutArgument<string> Gets the max computed version 
-* AssemblyVersions  OutArgument<IEnumerable<Version>>  Gets the updated assembly versions 
-* AssemblyFileVersions  OutArgument<IEnumerable<Version>>  Gets the updated assembly versions 
-* AssemblyInformationalVersions  OutArgument<IEnumerable<string>>  Gets the updated assembly versions 
+
+| Property | Direction   | Comment   |
+|:---------|:------------|:----------|
+| Files    | InArgument<IEnumerable<string>>  [Required] | Sets the AssemblyInfo files to update |
+| AssemblyVersion |InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(current) <br>$(increment) <br>$(date:<format>) <br> e.g.  “$(current) .$(current).$(increment).$(date:yyyy)“ |
+| AssemblyFileVersion | InArgument<string>  | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(current) <br>$(increment) <br>$(date:<format>) |
+| AssemblyInformationalVersion | InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyCompany | InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyConfiguration | InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyCopyright | InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyCulture | InArgument<string> | Setting the value to null will disable updating this attribute |
+| AssemblyDelaySign | InArgument<bool?>  | Setting the value to null will disable updating this attribute. Set to true to mark the assembly for delay signing. |
+| AssemblyDescription | InArgument<string> | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| Guid | InArgument<System.Guid?> | Sets the assembly GUID. Setting the value to null will disable updating this attribute. |
+| AssemblyKeyFile  | InArgument<string> | Sets the key file to use to sign the assembly.  Setting the value to null will disable updating this attribute.  |
+| AssemblyKeyName | InArgument<string> | Sets the name of a key container within the CSP containing the key pair used to generate a strong name. Setting the value to null will disable updating this attribute |
+| AssemblyProduct | InArgument<string>  | Setting the value to null will disable updating this attribute.  The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyTitle | InArgument<string>  | Setting the value to null will disable updating this attribute. The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| AssemblyTrademark | InArgument<string>  | Setting the value to null will disable updating this attribute.  The following tokens are supported <br>$(version) <br>$(fileversion) <br>$(date:<format>) |
+| CLSCompliant | InArgument<bool?> | Set to true to mark the assembly CLS compliant. Setting the value to null will disable updating this attribute. |
+| ComVisible | InArgument<bool?> | Set to true to mark the assembly ComVisible . Setting the value to null will disable updating this |
+| MaxAssemblyVersion | OutArgument<Version> | Gets the max computed version |
+| MaxAssemblyFileVersion | OutArgument<Version> | Gets the max computed version | 
+| MaxAssemblyInformationalVersion | OutArgument<string> | Gets the max computed version |
+| AssemblyVersions | OutArgument<IEnumerable<Version>> | Gets the updated assembly version |
+| AssemblyFileVersions | OutArgument<IEnumerable<Version>> | Gets the updated assembly version | 
+| AssemblyInformationalVersions | OutArgument<IEnumerable<string>> | Gets the updated assembly version | 
+
+
+
 
 The following tokens are supported for replacement (all tokens are not supported by every property, see properties comments for the list of supported tokens):
 
@@ -93,13 +66,16 @@ The general usage for tokens is as follows
 To build the [Major], [Minor], [Release] or [Build] values in a version number e.g. AssemblyVersion = “$(current) .$(current).$(increment).$(date:yyyy)“ 
 To build a string based property e.g. AssemblyTitle="The version is $(version) $(date:yyyy)" 
 
-## Token Description 
-* $(current) Uses the current value i.e the current integer value for one of the[Major], [Minor], [Release] or [Build] values in a version number 
-* $(increment) Uses an incremented value i.e the current integer value plus one for one of the[Major], [Minor], [Release] or [Build] values in a version number 
-$(date:<format>) Uses the current date formatted with the specified standard date formatting string for one of the[Major], [Minor], [Release] or [Build] values in a version number, note the result must be an integer if being used to build a version number, but can be any string format if being used in a string based property 
-* $(version) The updated AssemblyVersion value 
-* $(fileversion) The updated AssemblyFileVersion value 
+| Token | Description |
+|:-----|:--------|
+| $(current) | Uses the current value i.e the current integer value for one of the[Major], [Minor], [Release] or [Build] values in a version number |
+| $(increment) | Uses an incremented value i.e the current integer value plus one for one of the[Major], [Minor], [Release] or [Build] values in a version number |
+| $(date:<format>) | Uses the current date formatted with the specified standard date formatting string for one of the[Major], [Minor], [Release] or [Build] values in a version number, note the result must be an integer if being used to build a version number, but can be any string format if being used in a string based property |
+| $(version) | The updated AssemblyVersion value |
+| $(fileversion) | The updated AssemblyFileVersion value |
 
+
+Running 
 
 ## Running the build
 
