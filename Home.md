@@ -44,7 +44,7 @@ The following activities are included this project. Once you are able to  integr
   * UnlockEnvironment 
   * WaitForEnvironmentToBecomeAvailable 
 * nUnit – [Getting started with the nUnit activity](Getting started with the nUnit activity) 
-* RoboCop -  [Getting started with the RoboCop activity](Getting started with the RoboCop activity) 
+* RoboCopy -  [Getting started with the RoboCopy activity](Getting started with the RoboCopy activity) 
 * SetBuildAgentStatus 
 * SharePointDeployment – [Getting started with the SharePointDeployment activity](Getting started with the SharePointDeployment activity) 
 * SSH 
